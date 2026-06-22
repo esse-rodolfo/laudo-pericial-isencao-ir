@@ -1,0 +1,27 @@
+{
+  "servico": {
+    "nome": "Serviço Médico Oficial Fictício de Demonstração - Hospital Modelo Exemplar",
+    "cnpj": "00.000.000/0001-00",
+    "cnes": "0000000"
+  },
+  "paciente": {
+    "nome": "Maria Fictícia da Silva Exemplo",
+    "cpf": "000.000.000-00"
+  },
+  "molestia": {
+    "nome": "Neoplasia Maligna",
+    "cid": "C50.9",
+    "data_diagnostico": "12/03/2026",
+    "fundamentacao": "Paciente do sexo feminino, 54 anos, encaminhada após nódulo mamário identificado em rastreamento. Mamografia e ultrassonografia demonstraram lesão BI-RADS 5 em mama esquerda. Biópsia por agulha grossa confirmou carcinoma ductal invasivo. Diagnóstico de neoplasia maligna de mama (CID C50.9) firmado em 12/03/2026, com indicação de tratamento oncológico, enquadrado entre as moléstias graves do art. 6º, XIV, da Lei nº 7.713/88. (DADOS FICTÍCIOS — SEM VALIDADE LEGAL.)"
+  },
+  "medico": {
+    "nome": "Dr. João Exemplo Demonstração de Souza",
+    "cpf": "111.111.111-11",
+    "matricula": "MAT-FICTICIA-0001",
+    "cns": "000000000000000",
+    "crm": "CRM-ES 00000"
+  },
+  "assinatura": {
+    "local_data": "Vitória/ES, 19 de junho de 2026"
+  }
+}

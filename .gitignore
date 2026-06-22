@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Saídas geradas (mantém só o exemplo de demonstração)
+exemplos/laudo-preenchido.docx
+laudo*.docx
+!exemplos/laudo-exemplo.docx
+!templates/laudo-template.docx
+
+# Log de execução
+memory/_index.jsonl

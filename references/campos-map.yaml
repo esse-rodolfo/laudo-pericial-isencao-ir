@@ -1,0 +1,35 @@
+# Mapa de placeholders do Laudo Pericial RFB (Isenção de IR).
+# Sintaxe: {{objeto.campo}} (mesma convenção da skill legal-contracts).
+# Todos os campos são obrigatórios, EXCETO {{servico.cnes}} (condicional).
+
+template:
+  arquivo: templates/laudo-template.docx
+  titulo: "LAUDO PERICIAL PARA FINS DE ISENÇÃO DO IMPOSTO DE RENDA"
+  # Literais fixos no template (NÃO são placeholders — não editáveis via vars):
+  frase_fixa: "Declaro, sob as penas da Lei, que o(a) paciente identificado(a) é portador(a) da moléstia grave, ou profissional, acima especificada."
+  tarja_exemplo: "EXEMPLO / MODELO — SEM VALIDADE LEGAL"   # removível via --sem-tarja
+
+placeholders:
+  servico:
+    - "{{servico.nome}}"     # Nome completo do Serviço Médico Oficial
+    - "{{servico.cnpj}}"     # CNPJ do serviço emitente
+    - "{{servico.cnes}}"     # CONDICIONAL: só se emitido por estabelecimento de saúde
+  paciente:
+    - "{{paciente.nome}}"    # Nome completo, sem abreviações
+    - "{{paciente.cpf}}"
+  molestia:
+    - "{{molestia.nome}}"            # Uma das 17 moléstias legais (ver molestias-art6.md)
+    - "{{molestia.cid}}"             # CID correspondente
+    - "{{molestia.data_diagnostico}}"
+    - "{{molestia.fundamentacao}}"   # Breve histórico clínico
+  medico:
+    - "{{medico.nome}}"
+    - "{{medico.cpf}}"
+    - "{{medico.matricula}}"  # Nº de registro no Serviço Médico Oficial
+    - "{{medico.cns}}"        # Cadastro Nacional de Saúde
+    - "{{medico.crm}}"
+  assinatura:
+    - "{{assinatura.local_data}}"   # ex: "Vitória/ES, 19 de junho de 2026"
+
+condicionais:
+  "{{servico.cnes}}": "Obrigatório apenas quando o laudo é emitido por estabelecimento de saúde."
